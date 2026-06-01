@@ -1,0 +1,1986 @@
+[
+  {
+    "id": "bm-001",
+    "name": "Goodface FinTech Interfaces",
+    "url": "https://goodface.agency/insight/top-10-fintech-product-interface-designs/",
+    "description": "金融科技产品界面设计精选文章，适合做 Fintech、SaaS 界面时找排版与交互参考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748390400000
+  },
+  {
+    "id": "bm-002",
+    "name": "Shift A",
+    "url": "https://www.dark.design/website/shift-a",
+    "description": "Dark Design 收录的暗色调网站案例，适合找深色界面与高级感视觉灵感。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748390340000
+  },
+  {
+    "id": "bm-003",
+    "name": "Layers",
+    "url": "https://layers.to/",
+    "description": "设计师作品与资源社区，适合发现新工具、新作品与界面灵感。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748390280000
+  },
+  {
+    "id": "bm-004",
+    "name": "81-web",
+    "url": "https://81-web.com/",
+    "description": "日本网页设计作品集合，按行业与风格分类，适合找日式排版与配色参考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748390220000
+  },
+  {
+    "id": "bm-005",
+    "name": "Godly",
+    "url": "https://godly.website/",
+    "description": "精选全球顶尖网页设计灵感库，案例质量极高，做官网与作品集前找方向必看。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": true,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748390160000
+  },
+  {
+    "id": "bm-006",
+    "name": "小红书",
+    "url": "https://www.xiaohongshu.com/explore",
+    "description": "生活方式与种草内容社区，设计师常用来感知审美趋势、版式与生活灵感。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748390100000
+  },
+  {
+    "id": "bm-007",
+    "name": "Pinterest",
+    "url": "https://www.pinterest.com/",
+    "description": "全球视觉灵感采集平台，适合建立情绪板、收集配图与确定设计方向。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748390040000
+  },
+  {
+    "id": "bm-008",
+    "name": "Behance",
+    "url": "https://www.behance.net/",
+    "description": "Adobe 旗下创意作品展示平台，适合查看完整项目案例与招聘作品集。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389980000
+  },
+  {
+    "id": "bm-009",
+    "name": "Notefolio",
+    "url": "https://notefolio.net/",
+    "description": "韩国创意作品集社区，聚集大量平面与品牌设计，适合找韩系视觉风格。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389920000
+  },
+  {
+    "id": "bm-010",
+    "name": "Deck.Gallery",
+    "url": "https://deck.gallery/",
+    "description": "精选优秀演示文稿与 Pitch Deck 设计，做提案与 PPT 时找版式灵感。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389860000
+  },
+  {
+    "id": "bm-011",
+    "name": "Cosmos",
+    "url": "https://www.cosmos.so/",
+    "description": "高质量图像策展型灵感平台，适合建立审美情绪板、收集视觉素材。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389800000
+  },
+  {
+    "id": "bm-012",
+    "name": "Dribbble",
+    "url": "https://dribbble.com/",
+    "description": "设计师作品展示社区，适合快速浏览 UI、图标与品牌设计的细节灵感。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": true,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389740000
+  },
+  {
+    "id": "bm-013",
+    "name": "站酷 ZCOOL",
+    "url": "https://www.zcool.com.cn/",
+    "description": "国内设计师作品与互动平台，覆盖平面、UI、插画，适合找中文语境参考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389680000
+  },
+  {
+    "id": "bm-014",
+    "name": "Workshopper",
+    "url": "https://www.workshopper.com/",
+    "description": "面向引导师与教练的工作坊方法资源库，提供协作流程模板与培训内容。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389620000
+  },
+  {
+    "id": "bm-015",
+    "name": "ZAK",
+    "url": "https://wearezak.com/",
+    "description": "加拿大温哥华创意品牌设计工作室官网，适合看品牌与代理商网站做法。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389560000
+  },
+  {
+    "id": "bm-016",
+    "name": "Mobbin",
+    "url": "https://mobbin.com/browse/ios/apps",
+    "description": "真实 App 界面库，收录完整流程截图，适合找移动端与 SaaS 交互参考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": true,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389500000
+  },
+  {
+    "id": "bm-017",
+    "name": "Undesign",
+    "url": "https://undesign.learn.uno/",
+    "description": "面向创作者的免费设计工具与资源合集，涵盖配色、插画、字体等导航入口。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389440000
+  },
+  {
+    "id": "bm-018",
+    "name": "Bloomsbury Visual Arts",
+    "url": "https://www.bloomsburyvisualarts.com/",
+    "description": "Bloomsbury 视觉艺术出版品牌，提供设计与艺术类专业书籍资源。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389380000
+  },
+  {
+    "id": "bm-019",
+    "name": "Nicely Done — Billing",
+    "url": "https://nicelydone.club/pages/billing",
+    "description": "Nicely Done 收录的 SaaS 计费页面设计案例，适合做付费与账单界面参考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389320000
+  },
+  {
+    "id": "bm-020",
+    "name": "Service Design Network",
+    "url": "https://www.service-design-network.org/",
+    "description": "全球服务设计行业组织，提供方法、案例与社区，适合系统学习服务设计。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389260000
+  },
+  {
+    "id": "bm-021",
+    "name": "iconfont",
+    "url": "https://www.iconfont.cn/",
+    "description": "阿里巴巴矢量图标库，海量可商用 SVG 与字体图标，支持项目管理与在线生成。",
+    "type": "图标",
+    "tags": [
+      "图标"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": true,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389200000
+  },
+  {
+    "id": "bm-022",
+    "name": "Spline",
+    "url": "https://spline.design/",
+    "description": "在线 3D 设计工具，可创建交互式 3D 场景与模型并导出到网页。",
+    "type": "3D/动效",
+    "tags": [
+      "3D/动效"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": true,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389140000
+  },
+  {
+    "id": "bm-023",
+    "name": "Framer",
+    "url": "https://www.framer.com/",
+    "description": "无代码网站搭建工具，可视化设计并直接发布响应式站点，适合作品集与落地页。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389080000
+  },
+  {
+    "id": "bm-024",
+    "name": "Squoosh",
+    "url": "https://squoosh.app/",
+    "description": "Google 出品的在线图片压缩工具，可对比画质与体积，适合优化网页素材。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748389020000
+  },
+  {
+    "id": "bm-025",
+    "name": "Rive",
+    "url": "https://rive.app/",
+    "description": "交互动画设计工具，制作可在产品中实时响应的矢量动效与状态机。",
+    "type": "3D/动效",
+    "tags": [
+      "3D/动效"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": true,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388960000
+  },
+  {
+    "id": "bm-026",
+    "name": "Iconic",
+    "url": "https://iconic.app/",
+    "description": "像素级精致的图标集，提供统一风格的线性与填充 SVG 图标，适合界面设计。",
+    "type": "图标",
+    "tags": [
+      "图标"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388900000
+  },
+  {
+    "id": "bm-027",
+    "name": "Noun Project",
+    "url": "https://thenounproject.com/",
+    "description": "海量符号图标与图片素材库，风格统一，适合做信息图与通用界面图标。",
+    "type": "图标",
+    "tags": [
+      "图标"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388840000
+  },
+  {
+    "id": "bm-028",
+    "name": "Remix Icon",
+    "url": "https://remixicon.com/",
+    "description": "开源中性风格图标库，线性与面性成对，免费可商用，适合界面系统。",
+    "type": "图标",
+    "tags": [
+      "图标"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388780000
+  },
+  {
+    "id": "bm-029",
+    "name": "Iconshock",
+    "url": "https://www.iconshock.com/",
+    "description": "商业图标素材站，提供 200 万+图标与 800 套图标集，风格覆盖极广。",
+    "type": "图标",
+    "tags": [
+      "图标"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388720000
+  },
+  {
+    "id": "bm-030",
+    "name": "Adobe Color",
+    "url": "https://color.adobe.com/create/color-wheel",
+    "description": "Adobe 在线配色工具，用色轮生成和谐配色方案，并可从图片提取色板。",
+    "type": "配色",
+    "tags": [
+      "配色"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388660000
+  },
+  {
+    "id": "bm-031",
+    "name": "Storytale",
+    "url": "https://storytale.io/",
+    "description": "成套插画与 3D 素材库，适合给落地页和产品配统一风格的高质量插图。",
+    "type": "3D/动效",
+    "tags": [
+      "3D/动效"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388600000
+  },
+  {
+    "id": "bm-032",
+    "name": "Iconoir",
+    "url": "https://iconoir.com/",
+    "description": "开源免费图标库，超过 1500 个统一风格线性图标，支持多种格式。",
+    "type": "图标",
+    "tags": [
+      "图标"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388540000
+  },
+  {
+    "id": "bm-033",
+    "name": "Feather",
+    "url": "https://feathericons.com/",
+    "description": "简洁开源线性图标集，轻量统一，常用于界面与开发项目。",
+    "type": "图标",
+    "tags": [
+      "图标"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388480000
+  },
+  {
+    "id": "bm-034",
+    "name": "Google Fonts",
+    "url": "https://fonts.google.com/",
+    "description": "谷歌免费网页字体库，可在线预览搭配并直接嵌入，适合确定字体方向。",
+    "type": "字体",
+    "tags": [
+      "字体"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": true,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388420000
+  },
+  {
+    "id": "bm-035",
+    "name": "unDraw",
+    "url": "https://undraw.co/illustrations",
+    "description": "开源可改色的扁平插画库，免费商用，适合给落地页和空状态配图。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388360000
+  },
+  {
+    "id": "bm-036",
+    "name": "SVGPORN",
+    "url": "https://svgporn.com/",
+    "description": "高质量品牌 Logo 的 SVG 矢量合集，适合做技术栈与合作方标识展示。",
+    "type": "图标",
+    "tags": [
+      "图标"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388300000
+  },
+  {
+    "id": "bm-037",
+    "name": "Unsplash",
+    "url": "https://unsplash.com/",
+    "description": "免费高清图片素材库，可商用，适合做封面、背景与情绪板配图。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388240000
+  },
+  {
+    "id": "bm-038",
+    "name": "Refero",
+    "url": "https://refero.design/apps",
+    "description": "真实产品 UI/UX 设计灵感库，按界面类型检索，适合找具体页面参考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": true,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388180000
+  },
+  {
+    "id": "bm-039",
+    "name": "Eco",
+    "url": "https://eco.com/narrative",
+    "description": "加密支付与稳定币应用，主打日常消费与储蓄的 Web3 金融产品。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388120000
+  },
+  {
+    "id": "bm-040",
+    "name": "大鱼研究笔记",
+    "url": "https://btcdayu.gitbook.io/dayu/",
+    "description": "整理公链与加密项目研报的 GitBook 笔记，适合做行业调研。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388060000
+  },
+  {
+    "id": "bm-041",
+    "name": "Bueno",
+    "url": "https://app.bueno.art/",
+    "description": "NFT 创作者工具，可批量生成图像并管理合约与发售，适合做 PFP 项目。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748388000000
+  },
+  {
+    "id": "bm-042",
+    "name": "Gnosis",
+    "url": "https://www.gnosis.io/",
+    "description": "去中心化金融基础设施，提供多签钱包与预测市场等链上工具。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387940000
+  },
+  {
+    "id": "bm-043",
+    "name": "Sui",
+    "url": "https://sui.io/",
+    "description": "高性能 Layer1 公链官网，面向开发者的区块链生态入口。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387880000
+  },
+  {
+    "id": "bm-044",
+    "name": "Lens Protocol",
+    "url": "https://lens.xyz/",
+    "description": "去中心化社交图谱协议，让创作者拥有自己的内容与粉丝关系。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387820000
+  },
+  {
+    "id": "bm-045",
+    "name": "Mest",
+    "url": "https://app.mest.io/",
+    "description": "链上资产分析工具，帮助用户更清晰地了解钱包持仓与收益。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387760000
+  },
+  {
+    "id": "bm-046",
+    "name": "Zapper",
+    "url": "https://zapper.fi/",
+    "description": "DeFi 资产管理看板，聚合多链钱包持仓、收益与交易于一个面板。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387700000
+  },
+  {
+    "id": "bm-047",
+    "name": "Dora",
+    "url": "https://www.ondora.xyz/",
+    "description": "链上数据浏览器，可视化以太坊的交互与地址活动。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387640000
+  },
+  {
+    "id": "bm-048",
+    "name": "DeBank",
+    "url": "https://debank.com/",
+    "description": "Web3 钱包资产追踪与社交平台，多链查看 DeFi 持仓与净值。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387580000
+  },
+  {
+    "id": "bm-049",
+    "name": "Mirror",
+    "url": "https://mirror.xyz/",
+    "description": "去中心化写作与发布平台，创作者可发文、众筹并把内容代币化。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387520000
+  },
+  {
+    "id": "bm-050",
+    "name": "Galxe",
+    "url": "https://galxe.com/",
+    "description": "Web3 任务与凭证平台，完成活动领取空投与链上身份徽章。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387460000
+  },
+  {
+    "id": "bm-051",
+    "name": "SFT Labs",
+    "url": "https://showroom.sftlabs.io/",
+    "description": "数字藏品与半同质化资产展示平台。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748387400000
+  },
+  {
+    "id": "bm-052",
+    "name": "ZNS",
+    "url": "https://zks.network/",
+    "description": "zkSync 生态域名服务，为地址绑定可读的 Web3 身份名称。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748387340000
+  },
+  {
+    "id": "bm-053",
+    "name": "Axie Infinity",
+    "url": "https://axieinfinity.com/",
+    "description": "知名链游 Axie Infinity 官网，基于 NFT 宠物的对战与经济系统。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387280000
+  },
+  {
+    "id": "bm-054",
+    "name": "Lenster",
+    "url": "https://lenster.xyz/",
+    "description": "基于 Lens 协议的去中心化社交客户端，类似 Web3 版推特。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387220000
+  },
+  {
+    "id": "bm-055",
+    "name": "BTCST",
+    "url": "https://www.btcst.finance/",
+    "description": "比特币标准算力代币项目，把挖矿算力代币化并参与 DeFi。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387160000
+  },
+  {
+    "id": "bm-056",
+    "name": "STEPN",
+    "url": "https://stepn.com/",
+    "description": "Web3 跑步赚币应用，结合 SocialFi 与 GameFi 的运动健康产品。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387100000
+  },
+  {
+    "id": "bm-057",
+    "name": "Seed Club",
+    "url": "https://network.seedclub.xyz/",
+    "description": "面向社区与 DAO 的孵化网络，帮助创作者社区代币化运营。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748387040000
+  },
+  {
+    "id": "bm-058",
+    "name": "Livepeer",
+    "url": "https://livepeer.org/",
+    "description": "去中心化视频转码网络，为应用提供低成本直播与流媒体基础设施。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386980000
+  },
+  {
+    "id": "bm-059",
+    "name": "DeSo",
+    "url": "https://www.deso.com/",
+    "description": "专为社交媒体应用打造的去中心化社交区块链。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386920000
+  },
+  {
+    "id": "bm-060",
+    "name": "CyberConnect",
+    "url": "https://cyberconnect.me/",
+    "description": "去中心化社交网络协议，帮助应用接入可移植的社交关系图谱。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386860000
+  },
+  {
+    "id": "bm-061",
+    "name": "Delysium",
+    "url": "https://chat.delysium.com/",
+    "description": "AI 游戏与虚拟世界平台，主打 AI 智能体与链游体验。",
+    "type": "AI",
+    "tags": [
+      "AI"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748386800000
+  },
+  {
+    "id": "bm-062",
+    "name": "Play",
+    "url": "https://createwithplay.com/",
+    "description": "无代码移动 App 设计工具，可直接构建并预览真实 iOS 应用。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386740000
+  },
+  {
+    "id": "bm-063",
+    "name": "Clab.AI",
+    "url": "https://clab.ai/",
+    "description": "AI 创作与工具平台。",
+    "type": "AI",
+    "tags": [
+      "AI"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748386680000
+  },
+  {
+    "id": "bm-064",
+    "name": "TextFX",
+    "url": "https://textfx.withgoogle.com/",
+    "description": "Google 与 Lupe Fiasco 合作的 AI 文字创意工具，面向歌词与文案玩法。",
+    "type": "AI",
+    "tags": [
+      "AI"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386620000
+  },
+  {
+    "id": "bm-065",
+    "name": "Airstack",
+    "url": "https://explorer.airstack.xyz/",
+    "description": "Web3 数据索引平台，可跨协议查询链上身份与社交数据。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386560000
+  },
+  {
+    "id": "bm-066",
+    "name": "ATMOS by Leeroy",
+    "url": "https://atmos.leeroy.ca/",
+    "description": "Leeroy 工作室的获奖级交互网页作品，适合看高端动效与 WebGL 案例。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386500000
+  },
+  {
+    "id": "bm-067",
+    "name": "Web3.com",
+    "url": "https://web3.com/",
+    "description": "Web3 入门门户，聚合钱包、身份与生态导航。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748386440000
+  },
+  {
+    "id": "bm-068",
+    "name": "Web3 Passport",
+    "url": "https://web3.com/passport",
+    "description": "Web3.com 的链上身份护照，聚合地址成就与凭证。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748386380000
+  },
+  {
+    "id": "bm-069",
+    "name": "Crypto Jobs List — Designer",
+    "url": "https://cryptojobslist.com/designer",
+    "description": "加密行业招聘网站的设计师板块，专找 Web3 设计岗位。",
+    "type": "求职",
+    "tags": [
+      "求职"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386320000
+  },
+  {
+    "id": "bm-070",
+    "name": "V2EX",
+    "url": "https://www.v2ex.com/?tab=jobs",
+    "description": "国内技术创意社区 V2EX 的工作板块，常有远程与互联网职位。",
+    "type": "求职",
+    "tags": [
+      "求职"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386260000
+  },
+  {
+    "id": "bm-071",
+    "name": "Cryptocurrency Jobs",
+    "url": "https://cryptocurrencyjobs.co/",
+    "description": "加密与区块链行业招聘平台，聚合全球远程 Web3 职位。",
+    "type": "求职",
+    "tags": [
+      "求职"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386200000
+  },
+  {
+    "id": "bm-072",
+    "name": "Web3 Career",
+    "url": "https://web3.career/",
+    "description": "Web3 招聘网站，按薪资与技能筛选区块链行业职位。",
+    "type": "求职",
+    "tags": [
+      "求职"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386140000
+  },
+  {
+    "id": "bm-073",
+    "name": "DeJob",
+    "url": "https://www.dejob.top/job",
+    "description": "Web3 远程招聘平台，主要面向中文区块链从业者。",
+    "type": "求职",
+    "tags": [
+      "求职"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386080000
+  },
+  {
+    "id": "bm-074",
+    "name": "RSS3",
+    "url": "https://rss3.io/",
+    "description": "开放信息索引层，把链上与社交活动聚合成可订阅的信息流。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748386020000
+  },
+  {
+    "id": "bm-075",
+    "name": "Hoot.it",
+    "url": "https://hoot.it/",
+    "description": "区块链活动探索工具，便捷查看地址与协议的链上行为。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748385960000
+  },
+  {
+    "id": "bm-076",
+    "name": "Crossbell",
+    "url": "https://crossbell.io/",
+    "description": "面向社交的区块链，让用户拥有自己的关注、动态等社交数据。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385900000
+  },
+  {
+    "id": "bm-077",
+    "name": "xfeed",
+    "url": "https://xfeed.app/",
+    "description": "基于 Crossbell 的去中心化社交信息流应用。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748385840000
+  },
+  {
+    "id": "bm-078",
+    "name": "xLog",
+    "url": "https://xlog.app/",
+    "description": "去中心化博客平台，写作内容上链，主打写作、拥有与赚取。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385780000
+  },
+  {
+    "id": "bm-079",
+    "name": "GateX Security 登录",
+    "url": "https://ce.gatexsecurity.com:1666/user/login",
+    "description": "Gate 内部安全系统登录页，属工作账号入口。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748385720000
+  },
+  {
+    "id": "bm-080",
+    "name": "Lark 文档 — macOS 安装",
+    "url": "https://gtglobal.jp.larksuite.com/docx/HBMQd9kSqob8MJxALsSjVyPNpFa",
+    "description": "飞书 Lark 文档：macOS 软件安装说明，团队内部资料。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385660000
+  },
+  {
+    "id": "bm-081",
+    "name": "TRDR",
+    "url": "https://trdr.io/",
+    "description": "加密行情终端，提供多交易所图表与盯盘看板。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385600000
+  },
+  {
+    "id": "bm-082",
+    "name": "CoinAnk",
+    "url": "https://coinank.com/proChart",
+    "description": "加密订单流足迹图工具，实时观察 BTC 等合约的主动买卖。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385540000
+  },
+  {
+    "id": "bm-083",
+    "name": "Orion Terminal",
+    "url": "https://orionterminal.com/screener",
+    "description": "去中心化交易终端，聚合多平台流动性的行情筛选器。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385480000
+  },
+  {
+    "id": "bm-084",
+    "name": "aggr.trade",
+    "url": "https://aggr.trade/all",
+    "description": "实时聚合各大交易所成交流的可视化盯盘工具。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385420000
+  },
+  {
+    "id": "bm-085",
+    "name": "BabyPips Forex Hours",
+    "url": "https://www.babypips.com/tools/forex-market-hours",
+    "description": "外汇市场时段转换工具，配套外汇交易学习资源。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385360000
+  },
+  {
+    "id": "bm-086",
+    "name": "DEV Community",
+    "url": "https://dev.to/",
+    "description": "开发者技术博客社区，分享编程文章与经验，适合学习前端与工程实践。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385300000
+  },
+  {
+    "id": "bm-087",
+    "name": "编程随想",
+    "url": "https://program-think.blogspot.com/",
+    "description": "关注隐私、安全与技术自由话题的长期中文博客。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385240000
+  },
+  {
+    "id": "bm-088",
+    "name": "Threads",
+    "url": "https://threads.com/",
+    "description": "Meta 旗下文字社交应用，可作为内容与品牌动态的灵感来源。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385180000
+  },
+  {
+    "id": "bm-089",
+    "name": "Web Card UI — DStudio",
+    "url": "https://dribbble.com/shots/20719383-Web-Card-UI",
+    "description": "Dribbble 上的 Web 卡片 UI 设计稿，适合做卡片组件参考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385120000
+  },
+  {
+    "id": "bm-090",
+    "name": "Wise Design",
+    "url": "https://wise.design/components",
+    "description": "Wise 公开的设计系统与组件库，适合学习大厂设计规范。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385060000
+  },
+  {
+    "id": "bm-091",
+    "name": "Maciej Zadykowicz",
+    "url": "https://www.maciej.co/",
+    "description": "设计师 Maciej Zadykowicz 个人作品集，适合看交互型作品集做法。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748385000000
+  },
+  {
+    "id": "bm-092",
+    "name": "Roman Tesliuk",
+    "url": "https://www.pixelwrld.co/roman/about-me",
+    "description": "设计师 Roman Tesliuk 个人介绍页，作品集网站参考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384940000
+  },
+  {
+    "id": "bm-093",
+    "name": "Miao Zhang — Flowing",
+    "url": "https://zhangmiao.myportfolio.com/the-design-and-evaluation-of-flowing",
+    "description": "设计师张淼 Flowing 项目案例，展示完整设计过程与思考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384880000
+  },
+  {
+    "id": "bm-094",
+    "name": "Xiying Bao",
+    "url": "https://xiyingbao.webflow.io/",
+    "description": "设计师 Xiying Bao 的 Webflow 作品集网站。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384820000
+  },
+  {
+    "id": "bm-095",
+    "name": "Evan Stark",
+    "url": "https://starklysaid.com/",
+    "description": "创意文案 Evan Stark 个人网站，适合看文案驱动的网站表达。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384760000
+  },
+  {
+    "id": "bm-096",
+    "name": "Wen Xie",
+    "url": "https://www.wenxdesign.com/",
+    "description": "UX 设计师 Wen Xie 作品集，展示完整 UX 项目案例。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384700000
+  },
+  {
+    "id": "bm-097",
+    "name": "Kiwi Guo",
+    "url": "https://kiwig.xyz/",
+    "description": "设计师 Kiwi Guo 个人作品集网站。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384640000
+  },
+  {
+    "id": "bm-098",
+    "name": "Arcade Brick — Yichen Xie",
+    "url": "https://www.yichenxie.com/arcade-brick",
+    "description": "设计师谢一辰的 Arcade Brick 项目案例页。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384580000
+  },
+  {
+    "id": "bm-099",
+    "name": "Quidco",
+    "url": "https://www.quidco.com/",
+    "description": "英国购物返现平台，通过它跳转购物可拿返利。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384520000
+  },
+  {
+    "id": "bm-100",
+    "name": "Urban Outfitters",
+    "url": "https://www.urbanoutfitters.com/en-gb/mens-hoodies-sweatshirts",
+    "description": "Urban Outfitters 英国站男装卫衣品类页，购物参考。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384460000
+  },
+  {
+    "id": "bm-101",
+    "name": "SSENSE",
+    "url": "https://www.ssense.com/",
+    "description": "高端时尚电商 SSENSE，可淘设计师品牌折扣单品。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384400000
+  },
+  {
+    "id": "bm-102",
+    "name": "COS",
+    "url": "https://www.cosstores.com/",
+    "description": "COS 极简风服饰品牌官方商店。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384340000
+  },
+  {
+    "id": "bm-103",
+    "name": "Weekday",
+    "url": "https://www.weekday.com/",
+    "description": "Weekday 北欧风男装与外套品牌商店。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384280000
+  },
+  {
+    "id": "bm-104",
+    "name": "AMZ123",
+    "url": "https://www.amz123.com/",
+    "description": "亚马逊跨境电商导航与资讯门户，聚合卖家工具与出海资源。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384220000
+  },
+  {
+    "id": "bm-105",
+    "name": "雨果网 — eBay 海外仓",
+    "url": "https://www.cifnews.com/article/124637",
+    "description": "雨果网关于 eBay 海外仓销售权限申请的跨境电商资讯文章。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384160000
+  },
+  {
+    "id": "bm-106",
+    "name": "eBay Seller Hub",
+    "url": "https://www.ebay.com/sh/ovw",
+    "description": "eBay 卖家中心后台，管理刊登、订单与销售数据。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384100000
+  },
+  {
+    "id": "bm-107",
+    "name": "eBay",
+    "url": "https://www.ebay.com/",
+    "description": "全球综合电商与拍卖平台。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748384040000
+  },
+  {
+    "id": "bm-108",
+    "name": "拼多多 — 数码家电",
+    "url": "https://www.pinduoduo.com/home/3c/",
+    "description": "拼多多数码家电频道，低价团购入口。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383980000
+  },
+  {
+    "id": "bm-109",
+    "name": "小红书 — 个人页",
+    "url": "https://www.xiaohongshu.com/user/profile/645509570000000029012fc6",
+    "description": "小红书个人主页，作为内容运营与种草参考。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383920000
+  },
+  {
+    "id": "bm-110",
+    "name": "eDelivery",
+    "url": "https://www.edisebay.com/",
+    "description": "国际物流卖家后台，跨境发货管理。",
+    "type": "交易",
+    "tags": [
+      "交易"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "needs_review",
+    "source": "claude-recovered",
+    "createdAt": 1748383860000
+  },
+  {
+    "id": "bm-111",
+    "name": "设计师 Carroll — 小红书",
+    "url": "https://www.xiaohongshu.com/user/profile/60487e6b00000000010095b7",
+    "description": "设计师 Carroll 的小红书主页，分享设计干货与灵感。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383800000
+  },
+  {
+    "id": "bm-112",
+    "name": "Nomadic Tribe — makemepulse",
+    "url": "https://2019.makemepulse.com/",
+    "description": "makemepulse 获奖交互网页，适合看顶级 WebGL 沉浸式动效案例。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383740000
+  },
+  {
+    "id": "bm-113",
+    "name": "Rotato Compress",
+    "url": "https://tools.rotato.app/compress",
+    "description": "免费在线视频压缩工具，私密快速，适合压缩演示录屏。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383680000
+  },
+  {
+    "id": "bm-114",
+    "name": "Gate 品牌升级",
+    "url": "https://chaseitsme.github.io/gate_brand_upgrade/motion",
+    "description": "Gate 品牌升级动效展示页，个人制作的动效案例。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383620000
+  },
+  {
+    "id": "bm-115",
+    "name": "Learn Claude Code",
+    "url": "https://learn.shareai.run/en/s01/",
+    "description": "Claude Code 中文学习教程站，系统讲解 AI 编程助手用法。",
+    "type": "AI",
+    "tags": [
+      "AI"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383560000
+  },
+  {
+    "id": "bm-116",
+    "name": "Claude Code Design Guide",
+    "url": "https://github.com/6551Team/claude-code-design-guide",
+    "description": "GitHub 上的 Claude Code 设计指南文档，教用 AI 做设计与前端。",
+    "type": "AI",
+    "tags": [
+      "AI"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383500000
+  },
+  {
+    "id": "bm-117",
+    "name": "Word2MD",
+    "url": "https://www.word2md.net/zh",
+    "description": "在线 Word 转 Markdown 工具，免上传，快速安全。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383440000
+  },
+  {
+    "id": "bm-118",
+    "name": "COBE",
+    "url": "https://cobe.vercel.app/",
+    "description": "轻量 WebGL 地球组件演示，适合给网页加交互式 3D 地球。",
+    "type": "3D/动效",
+    "tags": [
+      "3D/动效"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383380000
+  },
+  {
+    "id": "bm-119",
+    "name": "edu 邮箱认证导航",
+    "url": "https://nav.edumails.cn/",
+    "description": "学生教育优惠导航站，汇总各类 edu 邮箱认证福利。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383320000
+  },
+  {
+    "id": "bm-120",
+    "name": "xiaoer 工具箱",
+    "url": "https://tools.xiaoerai.xyz/",
+    "description": "聚合常用在线工具的私人工具箱导航站。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383260000
+  },
+  {
+    "id": "bm-121",
+    "name": "Rerun",
+    "url": "https://rerun.io/",
+    "description": "面向机器人与多模态数据的物理 AI 可视化与调试工具。",
+    "type": "工具",
+    "tags": [
+      "工具"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383200000
+  },
+  {
+    "id": "bm-122",
+    "name": "Jackywine 开源网页特效",
+    "url": "https://x.com/Jackywine/status/1948214743707369503",
+    "description": "推文整理的几个开源网页特效代码库，适合让 AI 复刻炫酷网页效果。",
+    "type": "案例/参考",
+    "tags": [
+      "案例/参考"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383140000
+  },
+  {
+    "id": "bm-123",
+    "name": "Get 笔记",
+    "url": "https://www.biji.com/note",
+    "description": "AI 笔记工具，录音实时转写并智能总结。",
+    "type": "AI",
+    "tags": [
+      "AI"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383080000
+  },
+  {
+    "id": "bm-124",
+    "name": "Levels.fyi — 产品设计师薪资",
+    "url": "https://www.levels.fyi/zh-cn/t/product-designer",
+    "description": "按公司对比产品设计师薪酬数据，适合谈薪与求职参考。",
+    "type": "求职",
+    "tags": [
+      "求职"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "claude-recovered",
+    "createdAt": 1748383020000
+  }
+]

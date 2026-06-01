@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inspire Collection</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <img class="backdrop-top" src="./assets/floria-top.webp" alt="" />
+      <img class="backdrop-bottom" src="./assets/floria-bottom.webp" alt="" />
+    </div>
+
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="Inspire Collection home">
+          Inspire Collection
+        </a>
+
+        <div class="toolbar">
+          <button class="icon-button" id="toggleFavoritesButton" type="button" title="只看收藏" aria-label="只看收藏">
+            ☆
+          </button>
+          <button class="secondary-button" id="aiFillButton" type="button" title="批量核验并生成网站的一句话介绍和标签">批量描述</button>
+          <button class="secondary-button" id="exportButton" type="button" title="把当前资料库导出为 sites.json，替换文件夹里的同名文件即可永久保存">导出 JSON</button>
+          <button class="secondary-button" id="deleteModeButton" type="button">删除</button>
+          <button class="primary-button" id="saveDeleteButton" type="button" hidden>保存</button>
+          <button class="primary-button" id="addButton" type="button">添加网站</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="heroTitle">
+          <div class="hero-copy">
+            <p class="kicker">Studio archive</p>
+            <h1 id="heroTitle">
+              <span>The Useful</span>
+              <em>Archive.</em>
+            </h1>
+            <p class="hero-text">
+              像整理花材一样，把 AI、3D/动效、字体、配色、图标、交易与参考网站收进一个安静的私人资料库。
+            </p>
+            <div class="hero-stats" aria-label="Collection summary">
+              <span><strong id="totalCount">0</strong> Sites archived</span>
+              <span class="dot" aria-hidden="true">·</span>
+              <span><strong id="favoriteCount">0</strong> Pinned</span>
+            </div>
+          </div>
+          <div class="hero-bouquet" aria-hidden="true">
+            <img src="./assets/hero-bouquet-bright-cutout.png" alt="" />
+          </div>
+        </section>
+
+        <section class="filter-row" id="filters" aria-label="Collection filters">
+          <div class="search-wrap">
+            <span aria-hidden="true">⌕</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="搜索 AI、交易、3D/动效、字体、配色..."
+              autocomplete="off"
+            />
+          </div>
+          <div class="chip-list tag-filter-list" id="tagFilters"></div>
+          <button class="text-button" id="clearFiltersButton" type="button">清除筛选</button>
+        </section>
+
+        <section class="workspace" id="archive">
+          <div class="section-head">
+            <div>
+              <p class="kicker">Search result</p>
+              <h2 id="resultTitle">全部资源</h2>
+            </div>
+            <select id="sortSelect" aria-label="排序方式">
+              <option value="recent">最近添加</option>
+              <option value="name">名称 A-Z</option>
+              <option value="favorite">收藏优先</option>
+            </select>
+          </div>
+
+          <div class="cards" id="cards"></div>
+          <div class="empty-state" id="emptyState" hidden>
+            <h3>还没有匹配的网站</h3>
+            <p>换个关键词，或者把这个需求变成第一个收藏。</p>
+            <button class="primary-button" id="emptyAddButton" type="button">添加网站</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="siteDialog">
+      <form method="dialog" class="site-form" id="siteForm">
+        <div class="dialog-head">
+          <div>
+            <p class="kicker">Resource</p>
+            <h2 id="dialogTitle">添加网站</h2>
+          </div>
+          <button class="icon-button" value="cancel" type="button" id="closeDialogButton" aria-label="关闭">
+            ×
+          </button>
+        </div>
+
+        <input id="editingId" type="hidden" />
+        <div class="mode-chooser" id="modeChooser">
+          <button class="mode-card" id="manualModeButton" type="button">
+            <span>Manual</span>
+            <strong>手动添加一个网站</strong>
+            <small>只需要先填网站地址，名称、用途、标签可由 AI 解析生成。</small>
+          </button>
+          <button class="mode-card" id="bookmarkModeButton" type="button">
+            <span>Import</span>
+            <strong>导入书签 JSON</strong>
+            <small>一次性读取浏览器导出的 JSON 书签并批量加入资源库。</small>
+          </button>
+        </div>
+
+        <div class="manual-panel" id="manualPanel" hidden>
+          <label>
+            网站地址
+            <input id="urlInput" name="url" type="url" placeholder="https://..." />
+          </label>
+          <div class="parse-row">
+            <button class="secondary-button" id="aiParseButton" type="button">AI 解析网址</button>
+            <span id="parseStatus">粘贴网址后自动补全名称、用途和标签；也可以直接保存。</span>
+          </div>
+          <label>
+            网站名称
+            <input id="nameInput" name="name" placeholder="AI 会自动生成，可手动修改" />
+          </label>
+          <label>
+            一句话用途
+            <textarea id="descriptionInput" name="description" rows="3" placeholder="AI 会自动生成，可手动修改"></textarea>
+          </label>
+          <div class="form-grid">
+            <label>
+              标签
+              <select id="typeInput" name="type">
+                <option>AI</option>
+                <option>3D/动效</option>
+                <option>字体</option>
+                <option>配色</option>
+                <option>图标</option>
+                <option>案例/参考</option>
+                <option>求职</option>
+                <option>交易</option>
+                <option>工具</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="dialog-actions">
+            <button class="danger-button" id="deleteButton" type="button">删除</button>
+            <div>
+              <button class="secondary-button" id="backToModesButton" type="button">返回</button>
+              <button class="secondary-button" id="cancelButton" type="button">取消</button>
+              <button class="primary-button" type="submit">保存</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bookmark-panel" id="bookmarkPanel" hidden>
+          <div class="bookmark-import">
+            <label class="secondary-button file-button">
+              选择书签 JSON
+              <input id="bookmarkImportInput" type="file" accept="application/json,.json" />
+            </label>
+            <p id="bookmarkImportStatus">选择浏览器导出的 JSON 书签文件，然后点击继续导入。</p>
+          </div>
+          <div class="dialog-actions">
+            <span></span>
+            <div>
+              <button class="secondary-button" id="bookmarkBackButton" type="button">返回</button>
+              <button class="secondary-button" id="bookmarkCancelButton" type="button">取消</button>
+              <button class="primary-button" id="bookmarkContinueButton" type="button">继续导入</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="regenerateDialog" class="preview-dialog">
+      <form method="dialog" class="site-form">
+        <div class="dialog-head">
+          <div>
+            <p class="kicker">Batch Description</p>
+            <h2 id="regenerateDialogTitle">批量描述</h2>
+          </div>
+          <button class="icon-button" value="cancel" type="button" id="closeRegenerateDialogButton" aria-label="关闭">
+            ×
+          </button>
+        </div>
+
+        <!-- Mode Chooser Panel -->
+        <div class="mode-chooser" id="batchModeChooser">
+          <button class="mode-card" id="batchAllModeButton" type="button">
+            <span>Regenerate All</span>
+            <strong>从头生成</strong>
+            <small>重新核验并生成所有网址的名称、一句话介绍与分类标签。</small>
+          </button>
+          <button class="mode-card" id="batchBlankModeButton" type="button">
+            <span>Fill Blanks</span>
+            <strong>针对空白卡片生成</strong>
+            <small>仅针对当前一句话描述为空的网址卡片进行 AI 生成与完善。</small>
+          </button>
+        </div>
+
+        <!-- Preview Panel -->
+        <div class="batch-preview-panel" id="batchPreviewPanel" hidden>
+          <p class="preview-intro">先检查标题、标签和一句话介绍。确认后才会应用到全部网站。</p>
+          <div class="preview-tabs" role="tablist" aria-label="重新生成核验状态">
+            <button class="chip active" id="previewNeedsTab" type="button">待完善</button>
+            <button class="chip" id="previewVerifiedTab" type="button">已核验</button>
+          </div>
+          <div class="preview-list" id="regeneratePreviewList"></div>
+          <div class="dialog-actions">
+            <div class="preview-footer-status">
+              <span id="regeneratePreviewStatus"></span>
+              <span class="run-status idle" id="regenerateRunStatus">等待开始</span>
+            </div>
+            <div>
+              <button class="secondary-button" id="backToBatchChooserButton" type="button">返回</button>
+              <button class="secondary-button" id="cancelRegenerateButton" type="button">取消</button>
+              <button class="primary-button" id="applyRegenerateButton" type="button">确认入库</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+# 私有文件 —— 公开仓库不应包含
+Dia-Bookmarks.json
+Dia Recovery Kit.pdf
+.claude/
+
+# 系统/编辑器
+.DS_Store
+node_modules/
+*.log
