@@ -1982,5 +1982,21 @@
     "status": "verified",
     "source": "claude-recovered",
     "createdAt": 1748383020000
+  },
+  {
+    "id": "bm-125",
+    "name": "GSAP",
+    "url": "https://gsap.com/",
+    "description": "专业级 JavaScript 动画库，用于制作高性能 Web 动画、滚动动效和 SVG 动画。",
+    "type": "3D/动效",
+    "tags": [
+      "3D/动效"
+    ],
+    "scenarios": [],
+    "notes": "",
+    "favorite": false,
+    "status": "verified",
+    "source": "hermes-analyzed",
+    "createdAt": 1780363164606
   }
 ]
