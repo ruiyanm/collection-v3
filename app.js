@@ -182,6 +182,7 @@ const elements = {
   previewNeedsTab: document.querySelector("#previewNeedsTab"),
   previewVerifiedTab: document.querySelector("#previewVerifiedTab"),
   toast: document.querySelector("#toast"),
+  gitHubSaveButton: document.querySelector("#gitHubSaveButton"),
 };
 
 // localStorage 在隐私模式 / 禁用站点数据 / 部分自动化环境下会抛 SecurityError。
@@ -199,6 +200,14 @@ function safeStorageSet(key, value) {
     localStorage.setItem(key, value);
   } catch {
     // 存储被禁用：放弃持久化，本次会话仍可正常浏览。
+  }
+}
+
+function safeStorageRemove(key) {
+  try {
+    localStorage.removeItem(key);
+  } catch {
+    // 存储被禁用：静默跳过。
   }
 }
 
@@ -227,26 +236,42 @@ function hasSavedSites() {
   }
 }
 
-// 启动时的数据来源：
-// 1) 浏览器里已有编辑过的数据 → 用 localStorage（保留你的增删改）。
-// 2) 全新环境（换电脑 / 清缓存 / 别人访问）→ 读取文件夹里的 sites.json。
-// 3) 两者都没有 → 退回内置示例。
-// 这样收藏就沉淀成了仓库里的一份文件，不再只依赖某台电脑的浏览器缓存。
-async function bootstrapSites() {
-  if (!hasSavedSites()) {
-    try {
-      const response = await fetch("./sites.json", { cache: "no-store" });
-      if (response.ok) {
-        const data = await response.json();
-        if (Array.isArray(data) && data.length) {
-          state.sites = data.map(normalizeSiteTaxonomy);
-        }
-      }
-    } catch {
-      // 读取失败就保留已加载的内置示例。
-    }
+// GITHUB_TOKEN 从本地 localStorage 读取，用户首次使用时设置。
+function getGitHubToken() {
+  try {
+    return localStorage.getItem("gh_token") || "";
+  } catch {
+    return "";
   }
-  persist();
+}
+
+// GitHub 仓库信息
+const GITHUB_OWNER = "ruiyanm";
+const GITHUB_REPO = "inspire-collection";
+const GITHUB_BRANCH = "main";
+const SITES_JSON_PATH = "sites.json";
+
+// 始终从 GitHub 原始文件加载（解决 localStorage 缓存干扰问题）。
+// 线上版：从 GitHub raw 地址加载最新 sites.json。
+// 本地版：从 ./sites.json 加载。
+async function bootstrapSites() {
+  try {
+    const isOnline = window.location.protocol !== "file:";
+    const url = isOnline
+      ? `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${GITHUB_BRANCH}/${SITES_JSON_PATH}`
+      : "./sites.json";
+    const response = await fetch(url, { cache: "no-store" });
+    if (response.ok) {
+      const data = await response.json();
+      if (Array.isArray(data) && data.length) {
+        state.sites = data.map(normalizeSiteTaxonomy);
+      }
+    }
+  } catch {
+    // 加载失败时保留默认 starterSites
+  }
+  // 清掉 localStorage 旧缓存，确保不受干扰
+  safeStorageRemove(STORAGE_KEY);
   render();
 }
 
@@ -267,6 +292,82 @@ function exportSites() {
   link.remove();
   URL.revokeObjectURL(url);
   showToast(`已导出 ${state.sites.length} 个网站到 sites.json`);
+}
+
+// 把当前资料库保存到 GitHub 仓库（线上版直接写入，触发 Vercel 重新部署）。
+async function saveToGitHub() {
+  let token = getGitHubToken();
+  if (!token) {
+    token = prompt("首次使用需要设置 GitHub Token。\n请在 https://github.com/settings/tokens 生成一个 classic token（勾 repo 权限）后粘贴到这里：");
+    if (!token) {
+      showToast("已取消保存到 GitHub。");
+      return;
+    }
+    safeStorageSet("gh_token", token);
+  }
+
+  const payload = JSON.stringify(state.sites, null, 2) + "\n";
+  const btn = elements.gitHubSaveButton;
+  const originalText = btn.textContent;
+  btn.textContent = "保存中...";
+  btn.disabled = true;
+
+  try {
+    // 先获取当前文件 SHA（更新需要它）
+    const getResponse = await fetch(
+      `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${SITES_JSON_PATH}?ref=${GITHUB_BRANCH}`,
+      {
+        headers: {
+          Authorization: `token ${token}`,
+          Accept: "application/vnd.github.v3+json",
+        },
+      }
+    );
+
+    if (!getResponse.ok) {
+      throw new Error(`GitHub API 返回 ${getResponse.status}，请确认 Token 有效且有仓库权限。`);
+    }
+
+    const fileInfo = await getResponse.json();
+    const sha = fileInfo.sha;
+
+    // 写入新内容
+    const putResponse = await fetch(
+      `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${SITES_JSON_PATH}`,
+      {
+        method: "PUT",
+        headers: {
+          Authorization: `token ${token}`,
+          Accept: "application/vnd.github.v3+json",
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          message: `save: ${state.sites.length} sites (${new Date().toISOString().slice(0, 10)})`,
+          content: btoa(unescape(encodeURIComponent(payload))),
+          sha,
+          branch: GITHUB_BRANCH,
+        }),
+      }
+    );
+
+    if (!putResponse.ok) {
+      throw new Error(`GitHub 写入失败：${putResponse.status}`);
+    }
+
+    // 成功：清 localStorage、刷新页面
+    safeStorageRemove(STORAGE_KEY);
+    safeStorageRemove("gh_token"); // token 也清掉，因为等下刷新后 bootstrapSites 会重新从 GitHub raw 加载
+    // 但等一下刷新后还需要 token，所以在下一个 bootstrap 里再次提示用户？不合理。
+    // 实际上 token 应该保留，但 localStorage 中只有 gh_token 需要保留
+    // 重新设置 token（因为上一行删了）
+    safeStorageSet("gh_token", token);
+    showToast(`✅ 已保存到 GitHub！Vercel 自动部署中...`);
+    setTimeout(() => location.reload(), 1500);
+  } catch (error) {
+    showToast(`❌ 保存失败：${error.message}`);
+    btn.textContent = originalText;
+    btn.disabled = false;
+  }
 }
 
 function normalizeUrl(url) {
@@ -1594,4 +1695,5 @@ elements.aiParseButton.addEventListener("click", parseSiteFromUrl);
 elements.bookmarkImportInput.addEventListener("change", handleBookmarkFileChange);
 elements.bookmarkContinueButton.addEventListener("click", continueBookmarkImport);
 elements.exportButton.addEventListener("click", exportSites);
+elements.gitHubSaveButton.addEventListener("click", saveToGitHub);
 bootstrapSites();
