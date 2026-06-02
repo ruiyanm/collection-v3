@@ -247,7 +247,7 @@ function getGitHubToken() {
 
 // GitHub 仓库信息
 const GITHUB_OWNER = "ruiyanm";
-const GITHUB_REPO = "inspire-collection-v2";
+const GITHUB_REPO = "collection-v3";
 const GITHUB_BRANCH = "main";
 const SITES_JSON_PATH = "sites.json";
 
