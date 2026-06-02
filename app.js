@@ -252,20 +252,38 @@ const GITHUB_BRANCH = "main";
 const SITES_JSON_PATH = "sites.json";
 
 // 始终从 GitHub 原始文件加载（解决 localStorage 缓存干扰问题）。
-// 线上版：从 GitHub raw 地址加载最新 sites.json。
+// 线上版：先从 jsDelivr CDN 加载，失败则 fallback 到 GitHub raw。
 // 本地版：从 ./sites.json 加载。
 async function bootstrapSites() {
   try {
     const isOnline = window.location.protocol !== "file:";
-    const url = isOnline
-      ? `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${GITHUB_BRANCH}/${SITES_JSON_PATH}`
-      : "./sites.json";
-    const response = await fetch(url, { cache: "no-store" });
-    if (response.ok) {
-      const data = await response.json();
-      if (Array.isArray(data) && data.length) {
-        state.sites = data.map(normalizeSiteTaxonomy);
+    let data = null;
+    if (isOnline) {
+      // 尝试 jsDelivr CDN（更快更稳定）
+      try {
+        const resp = await fetch(`https://cdn.jsdelivr.net/gh/${GITHUB_OWNER}/${GITHUB_REPO}@${GITHUB_BRANCH}/${SITES_JSON_PATH}`, { cache: "no-store" });
+        if (resp.ok) data = await resp.json();
+      } catch {}
+      // fallback: GitHub raw
+      if (!data) {
+        try {
+          const resp = await fetch(`https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/refs/heads/${GITHUB_BRANCH}/${SITES_JSON_PATH}`, { cache: "no-store" });
+          if (resp.ok) data = await resp.json();
+        } catch {}
       }
+      // fallback 2: 本地 Vercel 部署的 sites.json
+      if (!data) {
+        try {
+          const resp = await fetch(`./${SITES_JSON_PATH}`, { cache: "no-store" });
+          if (resp.ok) data = await resp.json();
+        } catch {}
+      }
+    } else {
+      const resp = await fetch(`./${SITES_JSON_PATH}`, { cache: "no-store" });
+      if (resp.ok) data = await resp.json();
+    }
+    if (data && Array.isArray(data) && data.length) {
+      state.sites = data.map(normalizeSiteTaxonomy);
     }
   } catch {
     // 加载失败时保留默认 starterSites
@@ -343,7 +361,7 @@ async function saveToGitHub() {
         },
         body: JSON.stringify({
           message: `save: ${state.sites.length} sites (${new Date().toISOString().slice(0, 10)})`,
-          content: btoa(unescape(encodeURIComponent(payload))),
+          content: btoa(new TextEncoder().encode(payload).reduce((s, b) => s + String.fromCharCode(b), "")),
           sha,
           branch: GITHUB_BRANCH,
         }),
