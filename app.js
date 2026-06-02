@@ -247,31 +247,23 @@ function getGitHubToken() {
 
 // GitHub 仓库信息
 const GITHUB_OWNER = "ruiyanm";
-const GITHUB_REPO = "inspire-collection";
+const GITHUB_REPO = "inspire-collection-v2";
 const GITHUB_BRANCH = "main";
 const SITES_JSON_PATH = "sites.json";
 
-// 始终从 GitHub 原始文件加载（解决 localStorage 缓存干扰问题）。
-// 线上版：先从 jsDelivr CDN 加载，失败则 fallback 到 GitHub raw。
+// 从 GitHub raw 加载数据（public 仓库，直接可用）。
 // 本地版：从 ./sites.json 加载。
 async function bootstrapSites() {
   try {
     const isOnline = window.location.protocol !== "file:";
     let data = null;
     if (isOnline) {
-      // 尝试 jsDelivr CDN（更快更稳定）
+      // 从 GitHub raw 加载（public 仓库）
       try {
-        const resp = await fetch(`https://cdn.jsdelivr.net/gh/${GITHUB_OWNER}/${GITHUB_REPO}@${GITHUB_BRANCH}/${SITES_JSON_PATH}`, { cache: "no-store" });
+        const resp = await fetch(`https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/refs/heads/${GITHUB_BRANCH}/${SITES_JSON_PATH}`, { cache: "no-store" });
         if (resp.ok) data = await resp.json();
       } catch {}
-      // fallback: GitHub raw
-      if (!data) {
-        try {
-          const resp = await fetch(`https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/refs/heads/${GITHUB_BRANCH}/${SITES_JSON_PATH}`, { cache: "no-store" });
-          if (resp.ok) data = await resp.json();
-        } catch {}
-      }
-      // fallback 2: 本地 Vercel 部署的 sites.json
+      // fallback: Vercel 部署包内的 sites.json
       if (!data) {
         try {
           const resp = await fetch(`./${SITES_JSON_PATH}`, { cache: "no-store" });
